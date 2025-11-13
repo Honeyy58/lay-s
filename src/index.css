@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+/* Ripple helper for buttons */
+.btn-ripple {
+  position: relative;
+  overflow: hidden;
+}
+.btn-ripple::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  animation: ripple 600ms ease-out;
+}
+
+/* Swiper bullet color */
+.swiper-pagination-bullet-active {
+  background: #e42313;
+}
+
+/* Theme control: ensure Tailwind dark class drives appearance */
+html { color-scheme: light; }
+html.dark { color-scheme: dark; }
+/* Neutralize default backgrounds so Tailwind classes take over */
+:root { background-color: transparent; }
+body { background-color: transparent; color: inherit; }
